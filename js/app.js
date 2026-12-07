@@ -4,15 +4,15 @@ window.addEventListener("DOMContentLoaded", () => {
     // ----------------------------------------------------
     const translations = {
         en: {
-            "document-title": "Eternal Vows — Aayush & Aditi",
+            "document-title": "Eternal Vows — Aditi & Aayush",
             "loader-mantra": "श्री गणेशाय नमः",
             "loader-title": "Eternal Vows",
             "loader-subtitle": "Blessed by Mahadev",
             "select-lang-text": "Choose Language / भाषा चुनें",
             "open-btn": "Open Invitation",
             
-            "hero-title": "यदेतद् हृदयं तव तदस्तु हृदयं मम।<br>यदिदं हृदयं मम तदस्तु हृदयं तव॥",
-            "hero-names": "Aayush 🪷 Aditi",
+            "hero-title": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+            "hero-names": "Aditi 🪷 Aayush",
             "hero-date": "23<sup>rd</sup> &amp; 24<sup>th</sup> January 2027",
             "scroll-text": "Scroll to Begin",
             
@@ -65,16 +65,13 @@ window.addEventListener("DOMContentLoaded", () => {
             
             // Formal Invitation (Patrika)
             "invite-mantra-1": "॥ श्री गणेशाय नमः ॥",
-            "invite-mantra-2": "॥ श्री सचियाय मातायै नमः ॥",
-            "invite-mantra-3": "॥ श्री बांकल माता नमः ॥",
-            "invite-mantra-4": "॥ जय बालाजी ॥",
             "welcome-title": "Welcome",
             "invite-blessings-label": "With the Blessings of",
-            "invite-elders": "Late Gokulbai &amp;<br>Late Onkarlalji Laddha",
-            "invite-hosts": "Surekha &amp; Sanjay Laddha",
-            "invite-request": "cordially request the honour of your presence at the wedding celebration of their son",
-            "invite-daughter-label": "Daughter of",
-            "invite-bride-parents": "Mrs. Rama &amp; Mr. Mukesh ji Somani",
+            "invite-elders": "Late Shardabai Somani &amp;<br>Late Ramchandraji Somani",
+            "invite-hosts": "Rama &amp; Mukesh Somani",
+            "invite-request": "cordially request the honour of your presence at the wedding celebration of their daughter",
+            "invite-son-label": "Son of",
+            "invite-groom-parents": "Surekha &amp; Sanjay Laddha",
 
             // Venue
             "venue-title": "Venue",
@@ -87,28 +84,28 @@ window.addEventListener("DOMContentLoaded", () => {
             // Family & Well-wishers
             "family-title": "With Our Families",
             "family-subtitle": "Hearts that make this celebration whole",
-            "family-happiness-title": "Sharing the Happiness",
-            "family-happiness-names": "Pushpa Laddha<br>Vinay Laddha<br>Shobha and Subhash Totla<br>Manda and Hemant Bhutada<br>Nileema and Kiran Kabra",
-            "family-delighted-title": "Delighted",
-            "family-delighted-names": "Sunil and Urmila Baheti<br>Saras and Sanjana Laddha<br>Anushri and Raunak Dhoot<br>Smruti and Subhas Partani<br>Sanjyoti and Ajay Chandak<br>Ujjwala Anil Mundra<br>Archana Kabra",
-            "family-nanihal-title": "Nanihal",
-            "family-nanihal-names": "Santosh Pannalalji Kabra<br>Manisha Bankatji Kabra",
-            "family-regards-title": "With Warm Regards",
-            "family-regards-names": "Shivchandra Ji Laddha<br>Satyanarayan Ji Laddha<br>Damodar Ji Laddha<br>Gaurinandan Ji Laddha<br><span class=\"family-names-all\">and the entire Laddha family</span>",
+            "family-vinit-title": "With Humble Regards",
+            "family-vinit-names": "Pushpa – Om Prakash Somani<br>Rama – Mukesh Somani<br>Manoj, Dhruv Somani",
+            "family-pratikshrat-title": "Eagerly Awaiting",
+            "family-pratikshrat-names": "Veena – Jagdish Somani<br>Rameshwaram, Gaurav, Rajat Somani",
+            "family-swagat-title": "Welcoming You",
+            "family-swagat-names": "Sunita – Rajesh Kuya<br>Kalpana – Prakash ji Lahoti<br>Indira Mantri<br>Chanchal – Mahesh ji Sodani<br>Seema – Pawan ji Lathi",
+            "family-nanihal-title": "Nanihal Paksh",
+            "family-nanihal-names": "Sangeeta – Jayprakash Maheshwari<br>Aarti – Narayan Maheshwari<br>Shalu – Narottam Maheshwari<br>Trupti – Bhupendra Maheshwari<br>Shaili – Dinesh Maheshwari<br>Aashi – Pritesh Maheshwari<br>Keshav, Parnika, Tara Maheshwari (Baverecha)",
 
             "rsvp-title": "Seek Blessings",
             "rsvp-subtitle": "With immense joy and the blessings of Lord Shiva, together with our families, we invite you to celebrate the beginning of our forever."
         },
         hi: {
-            "document-title": "अटूट बंधन — आयुष और अदिति",
+            "document-title": "अटूट बंधन — अदिति और आयुष",
             "loader-mantra": "श्री गणेशाय नमः",
             "loader-title": "अटूट बंधन",
             "loader-subtitle": "महादेव के आशीर्वाद से",
             "select-lang-text": "भाषा चुनें / Choose Language",
             "open-btn": "निमंत्रण पत्र खोलें",
             
-            "hero-title": "यदेतद् हृदयं तव तदस्तु हृदयं मम।<br>यदिदं हृदयं मम तदस्तु हृदयं तव॥",
-            "hero-names": "आयुष 🪷 अदिति",
+            "hero-title": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥",
+            "hero-names": "अदिति 🪷 आयुष",
             "hero-date": "23 एवं 24 जनवरी 2027",
             "scroll-text": "शुरू करने के लिए स्क्रॉल करें",
             
@@ -161,16 +158,13 @@ window.addEventListener("DOMContentLoaded", () => {
             
             // Formal Invitation (Patrika)
             "invite-mantra-1": "॥ श्री गणेशाय नमः ॥",
-            "invite-mantra-2": "॥ श्री सचियाय मातायै नमः ॥",
-            "invite-mantra-3": "॥ श्री बांकल माता नमः ॥",
-            "invite-mantra-4": "॥ जय बालाजी ॥",
             "welcome-title": "स्वागतम्",
             "invite-blessings-label": "आशीर्वाद",
-            "invite-elders": "स्व. गोकुलबाई एवं<br>स्व. ओंकारलालजी लड्ढा",
-            "invite-hosts": "सुरेखा एवं संजय लड्ढा",
-            "invite-request": "अपने सुपुत्र के शुभ विवाह समारोह में आपकी गरिमामयी उपस्थिति हेतु सादर आमंत्रित करते हैं",
-            "invite-daughter-label": "सुपुत्री",
-            "invite-bride-parents": "श्रीमती रमा एवं श्री मुकेश जी सोमानी",
+            "invite-elders": "स्व. शारदाबाई सोमानी एवं<br>स्व. रामचंद्रजी सोमानी",
+            "invite-hosts": "रमा एवं मुकेश सोमानी",
+            "invite-request": "अपनी सुपुत्री के शुभ विवाह समारोह में आपकी गरिमामयी उपस्थिति हेतु सादर आमंत्रित करते हैं",
+            "invite-son-label": "सुपुत्र",
+            "invite-groom-parents": "श्रीमती सुरेखा एवं श्री संजय जी लड्ढा",
 
             // Venue
             "venue-title": "आयोजन स्थल",
@@ -183,14 +177,14 @@ window.addEventListener("DOMContentLoaded", () => {
             // Family & Well-wishers
             "family-title": "हमारा परिवार",
             "family-subtitle": "वे हृदय जिनसे यह उत्सव पूर्ण होता है",
-            "family-happiness-title": "हर्षोल्लास में सम्मिलित",
-            "family-happiness-names": "पुष्पा लड्ढा<br>विनय लड्ढा<br>शोभा एवं सुभाष तोतला<br>मंदा एवं हेमंत भुतड़ा<br>नीलिमा एवं किरण काबरा",
-            "family-delighted-title": "आनंदित",
-            "family-delighted-names": "सुनील एवं उर्मिला बाहेती<br>सारस एवं संजना लड्ढा<br>अनुश्री एवं रौनक धूत<br>स्मृति एवं सुभाष परतानी<br>संज्योति एवं अजय चांडक<br>उज्ज्वला अनिल मूंदड़ा<br>अर्चना काबरा",
-            "family-nanihal-title": "ननिहाल",
-            "family-nanihal-names": "संतोष पन्नालालजी काबरा<br>मनीषा बंकटजी काबरा",
-            "family-regards-title": "सादर सस्नेह",
-            "family-regards-names": "शिवचंद्र जी लड्ढा<br>सत्यनारायण जी लड्ढा<br>दामोदर जी लड्ढा<br>गौरीनंदन जी लड्ढा<br><span class=\"family-names-all\">एवं समस्त लड्ढा परिवार</span>",
+            "family-vinit-title": "विनीत",
+            "family-vinit-names": "पुष्पा – ओमप्रकाश सोमानी<br>रमा – मुकेश सोमानी<br>मनोज, ध्रुव सोमानी",
+            "family-pratikshrat-title": "प्रतीक्षारत",
+            "family-pratikshrat-names": "वीणा – जगदीश सोमानी<br>रामेश्वरम, गौरव, रजत सोमानी",
+            "family-swagat-title": "स्वागतातुर",
+            "family-swagat-names": "सुनीता – राजेश कुया<br>कल्पना – प्रकाश जी लाहोटी<br>इंदिरा मंत्री<br>चंचल – महेश जी सोडानी<br>सीमा – पवन जी लाठी",
+            "family-nanihal-title": "ननिहाल पक्ष",
+            "family-nanihal-names": "संगीता – जयप्रकाश माहेश्वरी<br>आरती – नारायण माहेश्वरी<br>शालू – नरोत्तम माहेश्वरी<br>तृप्ति – भूपेंद्र माहेश्वरी<br>शैली – दिनेश माहेश्वरी<br>आशी – प्रीतेश माहेश्वरी<br>केशव, पर्णिका, तारा माहेश्वरी (बावरेचा)",
 
             "rsvp-title": "आशीर्वाद की कामना",
             "rsvp-subtitle": "अत्यंत हर्ष और भगवान शिव के आशीर्वाद के साथ, हमारे परिवारों के साथ मिलकर, हम आपको हमारे जीवन के नए अध्याय की शुरुआत का उत्सव मनाने के लिए आमंत्रित करते हैं।"
