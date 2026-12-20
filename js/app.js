@@ -48,10 +48,6 @@ window.addEventListener("DOMContentLoaded", () => {
             "time-mayra": "⏰ 09:00 AM onwards",
             "desc-mayra": "A heartfelt ceremony celebrating family bonds and ancestral traditions, where the maternal family presents gifts and blessings to welcome the couple.",
             
-            "tag-procession": "Baraat",
-            "title-procession": "Procession",
-            "time-procession": "⏰ 04:00 PM onwards",
-            "desc-procession": "The grand wedding procession of the groom starting with music, dance, and celebration as he rides to the wedding venue.",
             
             "tag-reception": "Celebration",
             "title-reception": "Wedding Reception",
@@ -71,7 +67,7 @@ window.addEventListener("DOMContentLoaded", () => {
             "invite-hosts": "Rama &amp; Mukesh Somani",
             "invite-request": "cordially request the honour of your presence at the wedding celebration of their daughter",
             "invite-son-label": "Son of",
-            "invite-groom-parents": "Surekha &amp; Sanjay Laddha",
+            "invite-groom-parents": "Surekha ji &amp; Sanjay ji Laddha",
 
             // Venue
             "venue-title": "Venue",
@@ -141,10 +137,6 @@ window.addEventListener("DOMContentLoaded", () => {
             "time-mayra": "⏰ सुबह 09:00 बजे से",
             "desc-mayra": "पारिवारिक रिश्तों और परंपराओं का जश्न मनाने वाला समारोह, जहां ननिहाल पक्ष द्वारा उपहार और आशीर्वाद भेंट किए जाते हैं।",
             
-            "tag-procession": "बारात प्रस्थान",
-            "title-procession": "निकासी एवं बारात",
-            "time-procession": "⏰ शाम 04:00 बजे से",
-            "desc-procession": "धूमधाम, बैंड-बाजे और थिरकते बारातियों के साथ दूल्हे का भव्य बारात प्रस्थान।",
             
             "tag-reception": "विवाह प्रीतिभोज",
             "title-reception": "शादी का रिसेप्शन",
@@ -267,7 +259,6 @@ window.addEventListener("DOMContentLoaded", () => {
                     if (key.includes("ganesh")) timeStr = "08:00";
                     else if (key.includes("mayra")) timeStr = "09:00";
                     else if (key.includes("carnival")) timeStr = "02:00";
-                    else if (key.includes("procession")) timeStr = "04:00";
                     else if (key.includes("reception")) timeStr = "06:00";
                     else if (key.includes("ring")) timeStr = "07:00";
                     else if (key.includes("sangeet")) timeStr = "07:30";
