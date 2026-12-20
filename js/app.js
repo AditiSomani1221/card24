@@ -85,7 +85,7 @@ window.addEventListener("DOMContentLoaded", () => {
             "family-pratikshrat-title": "Eagerly Awaiting",
             "family-pratikshrat-names": "Veena – Jagdish Somani<br>Rameshwaram, Gaurav, Rajat Somani",
             "family-swagat-title": "Welcoming You",
-            "family-swagat-names": "Sunita – Rajesh Kuya<br>Kalpana – Prakash ji Lahoti<br>Indira Mantri<br>Chanchal – Mahesh ji Sodani<br>Seema – Pawan ji Lathi",
+            "family-swagat-names": "Sunita – Rajesh Kuya<br>Kalpana – Prakash Lahoti<br>Shreemati Indira Mantri<br>Chanchal – Mahesh Sodani<br>Seema – Pawan Lathi",
             "family-nanihal-title": "Nanihal Paksh",
             "family-nanihal-names": "Sangeeta – Jayprakash Maheshwari<br>Aarti – Narayan Maheshwari<br>Shalu – Narottam Maheshwari<br>Trupti – Bhupendra Maheshwari<br>Shaili – Dinesh Maheshwari<br>Aashi – Pritesh Maheshwari<br>Keshav, Parnika, Tara Maheshwari (Baverecha)",
 
